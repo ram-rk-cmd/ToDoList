@@ -1,0 +1,74 @@
+.ToDoList {
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  margin-top: 100px;
+}
+h1 {
+  font-size: 4rem;
+}
+button {
+  padding: 5px 10px;
+
+  font-weight: bold;
+  border-radius: 5px;
+  border: none;
+  color: #ffffff;
+
+  margin-left: 10px;
+  cursor: pointer;
+  transition: background-color 0.5s ease;
+}
+
+input[type="text"] {
+  padding: 10px 10px;
+  font-size: 1.2rem;
+}
+
+.add-button {
+  background-color: black;
+}
+
+.add-button:hover {
+  background-color: #6c6c6c;
+}
+
+.delete-button:hover {
+  background-color: red;
+}
+
+.delete-button {
+  background-color: #cc0000;
+  margin-left: 10px;
+  padding: 8px 12px;
+}
+
+.move {
+  background-color: green;
+}
+
+.move-up:hover {
+  background-color: #00b300;
+}
+
+ol {
+  list-style-type: none;
+  padding: 0;
+  margin-top: 20px;
+  font-size: 1.5rem;
+}
+li {
+  padding: 15px;
+  margin-bottom: 10px;
+  border: #6c6c6c 3px solid;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+}
+.text {
+  flex: 1;
+}
+.timestamp {
+  font-size: 0.8rem;
+  color: #888888;
+  margin-left: 10px;
+}
